@@ -1,4 +1,3 @@
-## Hi there 👋
 Postdoctoral Research Fellow at the University of Exeter Medical School working at the interface of epidemiology, routinely collected healthcare data, and machine learning.
 
 My research focuses on developing reproducible analytical methods for studying heart failure, multimorbidity, cardiovascular disease, and digital health using large-scale electronic health records. I am particularly interested in risk prediction, explainable artificial intelligence, longitudinal data analysis, and digital twin approaches that support clinical decision-making.
